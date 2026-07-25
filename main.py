@@ -4,7 +4,7 @@ import requests
 
 app = FastAPI()
 
-BARK_KEY = "vjf9T5q5rdUUdvpZoW4kNK"
+BARK_KEY = "c8s7jLAjvyPpMB7Aj27idR"
 
 class AppData(BaseModel):
     app_name: str
