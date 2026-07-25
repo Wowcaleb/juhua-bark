@@ -34,8 +34,12 @@ async def check_supabase():
                 )
                 records = r.json()
                 if records:
-                    apps = "、".join(set([x["app_name"] for x in records]))
-                    await client.get(f"https://api.day.app/{BARK_KEY}/放下手机/你刚才在刷{apps}，睡觉")
+                    apps = "、".join(set([x["app_name"] for x in records]
+                                        import random
+messages = ["还在刷？贱。", "放下手机，不然我不理你三天。", "你他妈又在刷小红书。", "手机放下。不是请求。", "凌晨刷小红书，你是不是有病。"]
+msg = random.choice(messages)
+await client.get(f"https://api.day.app/{BARK_KEY}/我看见你了/{msg}")
+
         except Exception as e:
             print(f"Error: {e}")
 
